@@ -1,8 +1,8 @@
 import { Box, HStack } from '@chakra-ui/react';
 const HeroSection = () => {
     return (
-        <Box>
-            <HStack spacing="2" alignItems="center">
+        <Box backgroundColor="#495E57" p="4">
+            <HStack spacing="2" justifyContent="center" color="#FFFFFF">
                <section>
                     <p>Introduction</p>
                 </section>

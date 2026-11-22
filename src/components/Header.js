@@ -1,9 +1,10 @@
-import { Box, HStack } from '@chakra-ui/react';
+import { Box, HStack, Image } from '@chakra-ui/react';
 
 const Header = () => {
     return (
-        <Box as="nav" bg="gray.100" p="4">
-            <HStack spacing="4" alignItems="center">
+        <Box backgroundColor="#FFFFFF" p="4" fontWeight="bold">
+            <HStack spacing="4" justifyContent="space-between" maxWidth="1024px" margin="0 auto">
+                <Image src="Asset 20@4x.png" alt="Little Lemon Logo" width="auto" height="100px" />
                 <a href="#Home">Home</a>
                 <a href="#About">About</a>
                 <a href="#Menu">Menu</a>

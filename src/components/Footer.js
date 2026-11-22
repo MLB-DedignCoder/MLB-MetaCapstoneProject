@@ -3,8 +3,8 @@ import { Box, HStack, Image } from '@chakra-ui/react';
 const Footer = () => {
     return (
         <Box as="footer" p="4" bg="gray.100">
-            <HStack spacing="4" alignItems="center">
-                <Image src="Asset 20@4x.png" alt="© 2024 Little Lemon. All rights reserved." height="200px" width="auto" />
+            <HStack spacing="20" justifyContent="center" maxWidth="1280px" margin="0 auto">
+                <Image src="Asset 7@4x5.png" alt="© 2024 Little Lemon. All rights reserved." height="100px" width="auto" />
                 <section>
                     <p>Doormat Navigation</p>
                     <ul>
