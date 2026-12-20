@@ -1,37 +1,42 @@
-import { Box, HStack, Image } from '@chakra-ui/react';
+import { Box, HStack, VStack, Image, List, ListItem, Text } from '@chakra-ui/react';
 
 const Footer = () => {
     return (
-        <Box as="footer" p="4" bg="gray.100">
-            <HStack spacing="20" justifyContent="center" maxWidth="1280px" margin="0 auto">
-                <Image src="Asset 7@4x5.png" alt="© 2024 Little Lemon. All rights reserved." height="100px" width="auto" />
-                <section>
-                    <p>Doormat Navigation</p>
-                    <ul>
-                        <li><a href="#Home">Home</a></li>
-                        <li><a href="#About">About</a></li>
-                        <li><a href="#Menu">Menu</a></li>
-                        <li><a href="#Reservations">Reservations</a></li>
-                        <li><a href="#OrderOnline">Order Online</a></li>
-                        <li><a href="#Login">Login</a></li>
-                    </ul>
-                </section>
-                <section>
-                    <p>Contact Info</p>
-                    <ul>
-                        <li>123 Main Street, City, State 12345</li>
-                        <li>(123) 456-7890</li>
-                        <li>info@littlelemon.com</li>
-                    </ul>
-                </section>
-                <section>
-                    <p>Social Media Links</p>
-                    <ul>
-                        <li><a href="https://www.facebook.com/littlelemon">Facebook</a></li>
-                        <li><a href="https://www.instagram.com/littlelemon">Instagram</a></li>
-                        <li><a href="https://www.x.com/littlelemon">X</a></li>
-                    </ul>
-                </section>
+        <Box as="footer" p="10" bg="gray.100" fontFamily="Karla, sans-serif" fontSize="14px" color="gray.700">
+            <HStack justifyContent="space-between" maxWidth="1024px" margin="0 auto">
+                <HStack spacing="20" alignItems="flex-start">
+                    <VStack spacing="2" alignItems="flex-start">
+                        <Text fontWeight="bold">Doormat Navigation</Text>
+                        <List spacing="1">
+                            <ListItem><a href="#Home">Home</a></ListItem>
+                            <ListItem><a href="#About">About</a></ListItem>
+                            <ListItem><a href="#Menu">Menu</a></ListItem>
+                            <ListItem><a href="#Reservations">Reservations</a></ListItem>
+                            <ListItem><a href="#OrderOnline">Order Online</a></ListItem>
+                            <ListItem><a href="#Login">Login</a></ListItem>
+                        </List>
+                    </VStack>
+                    <VStack spacing="2" alignItems="flex-start">
+                        <Text fontWeight="bold">Contact Info</Text>
+                        <List spacing="1">
+                            <ListItem>123 Main Street, City, State 12345</ListItem>
+                            <ListItem>(123) 456-7890</ListItem>
+                            <ListItem>info@littlelemon.com</ListItem>
+                        </List>
+                    </VStack>
+                    <VStack spacing="2" alignItems="flex-start">
+                        <Text fontWeight="bold">Social Media Links</Text>
+                        <List spacing="1">
+                            <ListItem><a href="https://www.facebook.com/littlelemon">Facebook</a></ListItem>
+                            <ListItem><a href="https://www.instagram.com/littlelemon">Instagram</a></ListItem>
+                            <ListItem><a href="https://www.x.com/littlelemon">X</a></ListItem>
+                        </List>
+                    </VStack>
+                </HStack>
+                <VStack spacing="10" alignItems="center">
+                    <Image src="Asset 7@4x5.png" alt="© 2024 Little Lemon. All rights reserved." height="110px" width="auto" />
+                    <Text>© 2024 Little Lemon. All rights reserved.</Text>
+                </VStack>
             </HStack>
          </Box>
     );
